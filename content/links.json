@@ -1,4 +1,66 @@
 {
     "disclosure": "",
-    "items": {}
+    "items": {
+        "shop:bag": [
+            {
+                "title": "신세계백화점",
+                "url": "https://department.ssg.com",
+                "partner": ""
+            },
+            {
+                "title": "더현대닷컴 (현대백화점)",
+                "url": "https://www.thehyundai.com",
+                "partner": ""
+            },
+            {
+                "title": "롯데온 (롯데백화점)",
+                "url": "https://www.lotteon.com",
+                "partner": ""
+            },
+            {
+                "title": "신세계사이먼 프리미엄 아울렛",
+                "url": "https://www.premiumoutlets.co.kr",
+                "partner": ""
+            }
+        ],
+        "shop:fridge": [
+            {
+                "title": "쿠팡 로켓프레시",
+                "url": "https://www.coupang.com/np/campaigns/82",
+                "partner": ""
+            },
+            {
+                "title": "컬리",
+                "url": "https://www.kurly.com",
+                "partner": ""
+            },
+            {
+                "title": "SSG닷컴",
+                "url": "https://www.ssg.com",
+                "partner": ""
+            },
+            {
+                "title": "이마트몰",
+                "url": "https://emart.ssg.com",
+                "partner": ""
+            }
+        ],
+        "shop:microwave": [
+            {
+                "title": "배달의민족",
+                "url": "https://www.baemin.com",
+                "partner": ""
+            },
+            {
+                "title": "쿠팡이츠",
+                "url": "https://www.coupangeats.com",
+                "partner": ""
+            },
+            {
+                "title": "요기요",
+                "url": "https://www.yogiyo.co.kr",
+                "partner": ""
+            }
+        ]
+    }
 }

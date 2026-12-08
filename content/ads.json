@@ -1,7 +1,7 @@
 {
     "every": 4,
     "seconds": 10,
-    "statsUrl": "",
+    "statsUrl": "https://decodesk-stats.hp7256.workers.dev/e",
     "contact": "",
     "ads": [
         {
@@ -14,11 +14,10 @@
         },
         {
             "id": "ad_mxcrtm7l",
-            "type": "image",
+            "type": "video",
             "title": "gemini_generated_image_5yy2h25yy2h25yy2",
             "link": "https://www.hermes.com/kr/ko/category/women/shoes/loafers-and-mules/?utm_source=google&utm_medium=cpc&utm_campaign=KR_KO_DEFENSIVE_CATZ_SHOES&utm_term=SHOES_W_LOAFER_BROAD&gad_source=1&gad_campaignid=23897171229&gbraid=0AAAABCm77kHXo3FMUpTCz-wGlJn7C3WO7&gclid=Cj0KCQiArNTYBhCTARIsAFDons-fupFBZ7lEKQQzuVDdIZ1Xy6aVxRPePl0WQUWHsPgZmeThUlu8BWQaAvR7EALw_wcB",
-            "weight": 1,
-            "src": "gemini_generated_image_5yy2h25yy2h25yy2_2612071329.png"
+            "weight": 1
         }
     ]
 }
