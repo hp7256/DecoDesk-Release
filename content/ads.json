@@ -3,21 +3,5 @@
     "seconds": 10,
     "statsUrl": "https://decodesk-stats.hp7256.workers.dev/e",
     "contact": "",
-    "ads": [
-        {
-            "id": "ad_mxcrrohb",
-            "type": "image",
-            "title": "당신을 자극하는 향수",
-            "link": "https://www.bysuco.com/?srsltid=AY6E960P7uoSHWZvWIP8AHmY8oPuVYyTQC0yJQnTMDwpfTOyMoP5yCoT",
-            "weight": 10,
-            "src": "gemini_generated_image_3eup8q3eup8q3eup_2612071327.png"
-        },
-        {
-            "id": "ad_mxcrtm7l",
-            "type": "video",
-            "title": "gemini_generated_image_5yy2h25yy2h25yy2",
-            "link": "https://www.hermes.com/kr/ko/category/women/shoes/loafers-and-mules/?utm_source=google&utm_medium=cpc&utm_campaign=KR_KO_DEFENSIVE_CATZ_SHOES&utm_term=SHOES_W_LOAFER_BROAD&gad_source=1&gad_campaignid=23897171229&gbraid=0AAAABCm77kHXo3FMUpTCz-wGlJn7C3WO7&gclid=Cj0KCQiArNTYBhCTARIsAFDons-fupFBZ7lEKQQzuVDdIZ1Xy6aVxRPePl0WQUWHsPgZmeThUlu8BWQaAvR7EALw_wcB",
-            "weight": 1
-        }
-    ]
+    "ads": []
 }
