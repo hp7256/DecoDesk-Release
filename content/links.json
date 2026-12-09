@@ -21,6 +21,16 @@
                 "title": "신세계사이먼 프리미엄 아울렛",
                 "url": "https://www.premiumoutlets.co.kr",
                 "partner": ""
+            },
+            {
+                "title": "롯데아울렛 (롯데쇼핑)",
+                "url": "https://www.lotteshopping.com",
+                "partner": ""
+            },
+            {
+                "title": "현대아울렛 (현대백화점그룹)",
+                "url": "https://www.ehyundai.com",
+                "partner": ""
             }
         ],
         "shop:fridge": [
