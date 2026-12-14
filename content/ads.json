@@ -3,5 +3,13 @@
     "seconds": 10,
     "statsUrl": "https://decodesk-stats.hp7256.workers.dev/e",
     "contact": "",
-    "ads": []
+    "ads": [
+        {
+            "id": "ad_mxn049a1",
+            "type": "card",
+            "title": "보그",
+            "link": "https://www.vogue.co.kr/",
+            "weight": 1
+        }
+    ]
 }

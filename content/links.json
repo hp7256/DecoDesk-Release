@@ -53,6 +53,11 @@
                 "title": "이마트몰",
                 "url": "https://emart.ssg.com",
                 "partner": ""
+            },
+            {
+                "title": "",
+                "url": "",
+                "partner": ""
             }
         ],
         "shop:microwave": [
